@@ -80,161 +80,34 @@
 </div>
 
 
-## Tech Stack
+# Tech Stack
 
-### Languages
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" height="48" alt="Go"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="48" alt="Rust"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="48" alt="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="48" alt="C#"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="48" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" height="48" alt="Kotlin"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="48" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="48" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="48" alt="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="48" alt="Dart"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/haxe/haxe-original.svg" height="48" alt="Haxe"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" height="48" alt="Lua"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" height="48" alt="Ruby"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="48" alt="Bash"/>
-</div>
-
-<hr>
-
-### Frameworks & Platforms
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="48" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="48" alt="Next.js"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg" height="48" alt="Nuxt.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" height="48" alt="Vue.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" height="48" alt="Laravel"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="48" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" height="48" alt="NestJS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/htmx/htmx-original.svg" height="48" alt="HTMX"/>
-  <img src="https://cdn.simpleicons.org/hono" height="48" alt="Hono.js"/>
-  <img src="https://cdn.simpleicons.org/inertia" height="48" alt="Inertia.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/svelte/svelte-original.svg" height="48" alt="Svelte"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bun/bun-original.svg" height="48" alt="Bun"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg" height="48" alt="Three.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="48" alt="Tailwind CSS"/>
-  <img src="https://cdn.simpleicons.org/webassembly/654FF0" height="48" alt="WebAssembly"/>
-  <img src="https://cdn.simpleicons.org/shadcnui" height="48" alt="shadcn/ui"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="48" alt="Flutter"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" height="48" alt=".NET"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" height="48" alt="Android"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" height="48" alt="Astro"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" height="48" alt="WordPress"/>
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://img.shields.io/badge/Topcoat-4192C6?logoColor=white" height="28" alt="Topcoat"/>
-</div>
-
-<hr>
-
-### Backend & APIs
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" height="48" alt="Go"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="48" alt="Rust"/>
-  <img src="https://cdn.simpleicons.org/gin/00ADD8" height="48" alt="Gin"/>
-  <img src="https://cdn.simpleicons.org/tokio" height="48" alt="Tokio"/>
-  <img src="https://cdn.simpleicons.org/zap/FF6B00" height="48" alt="Zap Logging"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grpc/grpc-original.svg" height="48" alt="gRPC"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" height="48" alt="GraphQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="48" alt="REST APIs"/>
-  <img src="https://cdn.simpleicons.org/axios" height="48" alt="Axios"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="48" alt="Swagger"/>
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://img.shields.io/badge/Chi_Router-00ADD8?logo=go&logoColor=white" height="28" alt="Chi Router"/>
-  <img src="https://img.shields.io/badge/Protocol_Buffers-4285F4?logo=google&logoColor=white" height="28" alt="Protocol Buffers"/>
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?logoColor=white" height="28" alt="REST APIs"/>
-</div>
-
-<hr>
-
-### Databases & Storage
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="48" alt="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="48" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="48" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="48" alt="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" height="48" alt="Redis"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="48" alt="Supabase"/>
-</div>
-
-<hr>
-
-### Systems & Infrastructure
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="48" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="48" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="48" alt="Terraform"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="48" alt="AWS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" height="48" alt="Apache Kafka"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" height="48" alt="Nginx"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" height="48" alt="Elasticsearch"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sentry/sentry-original.svg" height="48" alt="Sentry"/>
-  <img src="https://cdn.simpleicons.org/opentelemetry" height="48" alt="OpenTelemetry"/>
-  <img src="https://cdn.simpleicons.org/vault/FFEC6E" height="48" alt="HashiCorp Vault"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" height="48" alt="Kubernetes"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" height="48" alt="Helm"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" height="48" alt="Cloudflare"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="48" alt="GitHub Actions"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" height="48" alt="Prometheus"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" height="48" alt="Grafana"/>
-</div>
-
-<hr>
-
-### Data Science 
-
-<div align="center">
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="48" alt="Scikit-learn"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="48" alt="Pandas"/>
-</div>
-
-<hr>
-
-### Development & Tools
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="48" alt="Git"/>
-  <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="48" alt="GitHub Actions"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="48" alt="Visual Studio Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" height="48" alt="Neovim"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" height="48" alt="Android Studio"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="48" alt="Vite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" height="48" alt="Vitest"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="48" alt="Playwright"/>
-  <img src="https://cdn.simpleicons.org/turborepo/EF4444" height="48" alt="Turborepo"/>
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="48" alt="Postman"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pnpm/pnpm-original.svg" height="48" alt="pnpm"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" height="48" alt="Composer"/>
-  <img src="https://cdn.simpleicons.org/zedindustries/084CCF" height="48" alt="Zed"/>
-  <img src="https://cdn.simpleicons.org/overleaf/47A141" height="48" alt="Overleaf"/>
-  <img src="https://cdn.simpleicons.org/typst/239DAD" height="48" alt="Typst"/>
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://img.shields.io/badge/Cargo-000000?logoColor=white" height="28" alt="Cargo"/>
-  <img src="https://img.shields.io/badge/Laragon-0E83CD?logo=laragon&logoColor=white" height="28" alt="Laragon"/>
-  <img src="https://img.shields.io/badge/HeidiSQL-4479A1?logo=mysql&logoColor=white" height="28" alt="HeidiSQL"/>
-  <img src="https://img.shields.io/badge/Kate-1B1B1B?logoColor=white" height="28" alt="Kate"/>
-</div>
+<table align="center">
+  <tr>
+    <td align="right" valign="middle"><b>Languages</b></td>
+    <td><img src="assets/tech/languages.svg" alt="Languages"/></td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle"><b>Frontend &amp; Mobile</b></td>
+    <td><img src="assets/tech/frontend.svg" alt="Frontend &amp; Mobile"/></td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle"><b>Backend &amp; APIs</b></td>
+    <td><img src="assets/tech/backend.svg" alt="Backend &amp; APIs"/></td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle"><b>Data &amp; ML</b></td>
+    <td><img src="assets/tech/data.svg" alt="Data &amp; ML"/></td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle"><b>Infra &amp; Observability</b></td>
+    <td><img src="assets/tech/infra.svg" alt="Infra &amp; Observability"/></td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle"><b>Dev Tools</b></td>
+    <td><img src="assets/tech/tools.svg" alt="Dev Tools"/></td>
+  </tr>
+</table>
 
 # GitRPG
 
