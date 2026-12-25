@@ -13,7 +13,6 @@
 <br>
 
 <div align="center">
-  <!-- TODO: this LinkedIn URL points to linkedin.com/in/torvalds (Linus Torvalds). Replace with your own profile. -->
   <a href="https://linkedin.com/in/hsnbinh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:nambinh236@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.youtube.com/@lazzerex8779"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
